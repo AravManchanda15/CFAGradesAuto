@@ -1,0 +1,111 @@
+const PAP_WINTER_25 = {
+    //This section doesn't change
+    sheetsId: "1U4PMIn4CmaM-GTgNpiMDY3THNzy9V1bhFDzqiKOWWyI",
+    rawSheetPrefix: "Rawdata-L",
+    hourSheetPrefix: "Hours-L",
+    //This DOES change
+    sessionPrefix: "PAP-2025-SPRING",
+  
+    //This section doesn't change
+    sessionDays: [DAYS.T, DAYS.Th],
+    sessionHourLength: 2.75,
+    graceMinutes: 2,
+  
+    //This section DOES change
+    startDate: new Date("3/24/2025"),
+    endDate: new Date("5/26/2025"), //Last day of class + 1 week buffer for 
+    lastSession: new Date("5/19/2025"), //This is the last day of class
+    daysOff: ["7/28/2024"], //Double check with a calendar if any holidays overlap. If you're not sure whether one counts, let me know.
+    //Ignore this line
+    partialDays: {},
+  
+    //This section
+    classStartTime: "4:00:00 PM",
+    classStartGraceMinutes: 15,
+  
+    //This line does change
+    levels: ["2", "3", "4", "6"],
+    //This line doesn't change
+    requireCFAEmail: false,
+    //Everything below DOES change
+    students: [
+      [
+        "Dinvuandidi Berenice Nsaku Kopela",
+        "Reuhen Bhalod",
+        "Yiting Huang",
+        "Aaron Luna",
+        "Jimmy Ye",
+        "Samuel Wu",
+        "Antony Chong",
+        "Eirwen Too",
+        "Ibrahiim Muhamud",
+        "Krishna Pratheek Madamala",
+        "Krishna Raheja",
+        "Mohamed Ahmed",
+        "Alan Li",
+        "Mouktheka Vejendla"
+      ],
+      [
+        "Abdulwahab Chaudhry",
+        "Alex Wen",
+        "Anthony Trenh",
+        "Ezri Sarabia Miranda",
+        "Henry Pham",
+        "Taha Chaudhry"
+      ],
+      [
+        "Elias Lafornara",
+        "Vincent Ly",
+        "Jacob Arquiza"
+      ],
+      [
+        "Ali Elferahaty",
+        "Regina Lin",
+        "Omar Elferahaty",
+      ]
+    ],
+    //This section can be left as is if you don't want to deal with it, but it might be helpful to clean up name corrections no longer necessary (if the student is no longer active).
+    studentNameCorrections: {
+      "tay wilson": "Tamrion Wilson",
+      "omor chowdhury": "Tasin Chowdhury",
+      "zaki hassan": "Zakariya Hassan",
+      "zeb felch": "Zebediah Felch",
+  
+      "bez": "Zebediah Felch",
+  
+      "junyu101": "Junyu Zhu",
+  
+      "ben madrid": "Benjamin Madrid",
+      "bemet hailu (she/her)": "Bemnet Hailu",
+      "bemi (she/her)": "Bemnet Hailu",
+  
+      "a diriye" : "Abdifatah Diriye",
+  
+      'b sydney vo (she/her)' : 'Sydney Vo',
+  
+      'yasinabdullahi' : "Yasin Abdullahi",
+  
+      'emily lin' : 'Yu-Chen Lin',
+      //New quarter corrections
+      'denise.k': "Denise Kinniebrew",
+      'amanueltesfagiorgis' : "Amanuel Tesfagiorgis",
+      "sam" : "Samuel Wu",
+      'sam wu' : "Samuel Wu",
+      'krishna pratheek madamala' : "Krishna Madamala",
+      'pratheek madamala' : "Krishna Madamala",
+      'berenice kopela': "Dinvuandidi Kopela",
+      'berenicekopela': "Dinvuandidi Kopela",
+      'maysen z' : "Maryann Zabaleta",
+      'john philip r. fesarit' : "John Fesarit",
+      'john philip' : "John Fesarit",
+      'jia quan' : "Jiaquan Wu",
+      "tim lin" : "Tianrong Lin",
+  
+      'jacob’s iphone' : "Jacob Arquiza",
+      "jacob's iphone" : "Jacob Arquiza",
+      "maysen" : "maryan zabaleta",
+      "quan’s iphone" : "Quan Le",
+      'sumaya’s':"Sumaya Mohamed",
+  
+    },
+  };
